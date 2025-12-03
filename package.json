@@ -1,0 +1,17 @@
+{
+  "name": "test-app",
+  "version": "1.0.0",
+  "description": "Test Lambda that simulates errors for testing the incident collector",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild index.ts --bundle --platform=node --target=node20 --format=esm --outfile=../dist/app-lambda/index.mjs --minify"
+  },
+  "keywords": ["lambda", "test"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.27.0",
+    "typescript": "^5.8.3"
+  }
+}
