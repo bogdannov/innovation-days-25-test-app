@@ -6,6 +6,11 @@ export const handler = async (event) => {
         throw new Error("Test Datadog lambda error");
     }
 
+    if (path === "/slow") {
+        console.log("Simulating SLOW lambda for testing");
+        await new Promise((resolve) => setTimeout(resolve, 10000));
+    }
+
     return {
         statusCode: 200,
         headers: { "Content-Type": "text/plain" },
